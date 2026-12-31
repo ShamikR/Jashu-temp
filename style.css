@@ -48,6 +48,8 @@ h2{font-size:clamp(44px,5vw,88px);margin:15px 0 42px}
 .syllabus li+li{margin-top:9px}
 
 .syllabus li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:#a36a21}
+.services article:last-child{grid-column:1/-1}
+.services article:last-child p{max-width:76ch}
 .services h3{font-size:clamp(24px,2.2vw,36px);margin:0}
 #about h2{margin-bottom:24px}
 #about p{max-width:48ch;font-size:clamp(16px,1.25vw,20px)}

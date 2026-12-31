@@ -80,7 +80,7 @@ function renderTrips(batches){
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date())
  const active=batches.filter(t=>t.end>=today)
  const fmt=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})
- $('#nextTitle').textContent=active.length===1?'Next batch':'Upcoming batches'
+ $('#nextTitle').textContent=active.length===1?'Next trip from Kolkata':'Upcoming trips from Kolkata'
  list.replaceChildren()
  for(const trip of active){
   const range=fmt.formatRange?fmt.formatRange(new Date(trip.start),new Date(trip.end)):[trip.start,trip.end].map(d=>fmt.format(new Date(d))).join(' – ')
@@ -92,10 +92,10 @@ function renderTrips(batches){
   dates.textContent=range
   spots.textContent=trip.spots||'Full'
   const request=trip.spots?'I’d like to enquire about':'Please add me to the waitlist for'
-  article.append(chatLink(trip.spots?'Enquire on WhatsApp':'Waitlist on WhatsApp','Hi Subhradeep, '+request+' the '+trip.location+' trip ('+range+').'))
+  article.append(chatLink(trip.spots?'Enquire on WhatsApp':'Waitlist on WhatsApp','Hi Subhradeep, '+request+' the '+trip.location+' trip from Kolkata ('+range+').'))
   list.append(article)
  }
- if(!active.length)list.append(chatLink('Ask about upcoming dates','Hi Subhradeep, when is your next trip?'))
+ if(!active.length)list.append(chatLink('Ask about upcoming dates','Hi Subhradeep, when is your next trip from Kolkata?'))
 }
 renderTrips([
   {

@@ -9,6 +9,9 @@
 - **Wildlife trips** — Read tracks, listen for alarm calls and observe animal behaviour.
 - **Wildlife photography trips** — Photograph wildlife in the field and review the day’s images together each evening.
 - **Jungle safaris** — Work with the guide and driver to position the Gypsy for a clear view while leaving the animal’s path open.
+- **Jungle Safari for Senior Citizens** — Discuss drive duration, boarding the Gypsy and mobility needs before booking.
+
+[Upcoming trips from Kolkata](https://shamikr.github.io/Jashu-temp/#batch)
 
 ## Selected photographs
 
