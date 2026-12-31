@@ -8,7 +8,7 @@ const seeded=[
  {location:'Gir Safari',start:'2027-03-05',end:'2027-03-12',spots:10}
 ]
 const validDate=s=>typeof s==='string'&&/^20\d\d-\d\d-\d\d$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().startsWith(s)
-const reply=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}})
+const reply=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}})
 export async function schedule(req,store,getUser){
  const read=req.method==='GET'
  if(!read&&req.method!=='POST')return reply({message:'Unsupported method.'},405)

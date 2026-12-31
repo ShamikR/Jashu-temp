@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whisper-of-the-wild.netlify.app/sitemap.xml
