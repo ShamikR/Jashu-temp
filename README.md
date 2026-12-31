@@ -1,6 +1,10 @@
 # Whisper of the Wild by Subhradeep Jashu
 **Wildlife photography · Workshops · Safaris**
 
+[Live website](https://whisper-of-the-wild.netlify.app/) · [Netlify source code](https://github.com/ShamikR/Jashu-temp/tree/netlify-production)
+
+This branch powers the static GitHub Pages preview with sample dates. The `netlify-production` branch contains the full website, dashboard, Netlify Functions and tests. Production deployments currently go directly to Netlify.
+
 ![A Bengal tiger looking out between trees](photos/b7.webp)
 
 ## In the field with Subhradeep
@@ -11,7 +15,7 @@
 - **Jungle safaris** — Work with the guide and driver to position the Gypsy for a clear view while leaving the animal’s path open.
 - **Jungle Safari for Senior Citizens** — Discuss drive duration, boarding the Gypsy and mobility needs before booking.
 
-[Upcoming trips from Kolkata](https://shamikr.github.io/Jashu-temp/#batch)
+[Upcoming trips from Kolkata](https://whisper-of-the-wild.netlify.app/#batch)
 
 ## Selected photographs
 
