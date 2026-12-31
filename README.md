@@ -1,4 +1,4 @@
-# Subhradeep Jashu
+# Whisper of the Wild by Subhradeep Jashu
 **Wildlife photography · Workshops · Safaris**
 
 ![A Bengal tiger looking out between trees](photos/b7.webp)
