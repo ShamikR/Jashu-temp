@@ -97,17 +97,12 @@ function renderTrips(batches){
  }
  if(!active.length)list.append(chatLink('Ask about upcoming dates','Hi Subhradeep, when is your next trip from Kolkata?'))
 }
-renderTrips([
-  {
-    "location": "Kanha",
-    "start": "2027-01-15",
-    "end": "2027-01-20",
-    "spots": 8
-  },
-  {
-    "location": "Gir Safari",
-    "start": "2027-03-05",
-    "end": "2027-03-12",
-    "spots": 10
-  }
-])
+async function loadBatch(){
+ try{
+  const response=await fetch('/api/batches',{cache:'no-store'})
+  if(!response.ok)throw Error()
+  renderTrips((await response.json()).batches)
+ }catch{renderTrips([])}
+}
+window.addEventListener('pageshow',loadBatch)
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadBatch()})

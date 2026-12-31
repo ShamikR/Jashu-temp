@@ -1,0 +1,1 @@
+{"name":"whisper-of-the-wild","private":true,"type":"module","scripts":{"build":"esbuild admin.js --bundle --format=esm --outfile=public/admin-bundle.js","test":"node --test"},"dependencies":{"@netlify/blobs":"^11.1.15","@netlify/identity":"^2.0.1","esbuild":"^0.28.2"}}

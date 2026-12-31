@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Manage batches | Subhradeep Jashu</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+body{background:#181e17;color:white}
+main{max-width:620px;padding:48px 6vw;margin:auto;box-sizing:content-box}
+.tag{color:var(--gold);margin-top:60px}
+h2{font-size:48px;margin-bottom:24px}
+p{color:#dfdfd9}
+label{display:block;margin:18px 0}
+input{display:block;background:white;color:#151914;font:16px Arial;border:0;padding:14px;border-radius:6px;width:100%;min-width:0;margin-top:6px;height:50px}
+.primary{margin-top:12px}[hidden]{display:none!important}
+#status{color:var(--gold)}
+#secret{font:20px monospace;overflow-wrap:anywhere;user-select:all}
+a{text-decoration:underline;text-underline-offset:5px}
+#forgot,#logout{padding:14px;text-decoration:underline}#logout{padding-left:0}
+#rows article{border-bottom:1px solid #ffffff40;padding:18px 0}
+#rows h3{font-size:30px;overflow-wrap:anywhere;margin:0}
+#rows p{margin:8px 0}
+#rows button,#cancel,#reveal{padding:12px 18px;text-decoration:underline;text-underline-offset:4px}
+#rows button:first-of-type{padding-left:0}
+#rows button:last-child{color:#ffaf96}
+#reveal{display:block;padding-left:0}
+button:disabled{opacity:.6}
+#status:empty{display:none}
+#status:not(:empty){position:sticky;top:0;z-index:2;background:#181e17;padding:12px 0}
+#deleteDialog{max-width:min(410px,90vw);padding:24px;background:var(--paper);color:var(--ink);border-radius:10px}
+#deleteDialog h3{margin:0;font-size:32px}
+#deleteDialog p{color:var(--ink);overflow-wrap:anywhere}
+#deleteDialog form{display:flex;gap:12px;justify-content:end;flex-wrap:wrap}
+#deleteDialog button{padding:12px 18px;border-radius:28px}
+#deleteDialog button[value="delete"]{background:#9c3126;color:white}
+</style></head><body><main>
+<a href="/#batch">View website</a>
+<div class="tag">Subhradeep Jashu</div>
+<h2>Manage batches</h2>
+<p id="status" role="status">Checking access…</p>
+<dialog id="deleteDialog" aria-labelledby="deleteTitle" aria-describedby="deleteDetails">
+<h3 id="deleteTitle">Delete this batch?</h3>
+<p id="deleteDetails"></p>
+<form method="dialog">
+<button value="cancel" autofocus>Cancel</button>
+<button value="delete">Delete batch</button>
+</form>
+</dialog>
+<form id="signin" hidden>
+<label>Email<input required type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false"></label>
+<label>Password<input required type="password" name="password" autocapitalize="none" spellcheck="false" maxlength="128" autocomplete="current-password"></label>
+<button id="reveal" type="button">Show password</button><button class="primary">Sign in</button>
+<button type="button" id="forgot">Forgot password?</button>
+</form>
+<section id="recovery" hidden>
+<p id="instructions">Enter the email for your dashboard account.</p>
+<form id="requestReset">
+<label>Email<input required type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false"></label>
+<button class="primary" id="send">Email reset link</button>
+</form>
+<form id="reset" hidden>
+<label>New password (12 characters minimum)<input required type="password" name="next" minlength="12" maxlength="128" autocomplete="new-password"></label>
+<label>Confirm password<input required type="password" name="confirm" autocomplete="new-password"></label>
+<button class="primary">Save password</button>
+</form>
+<p><a href="/admin">Return to sign in</a></p>
+</section>
+<section id="panel" hidden>
+<button id="logout">Sign out</button>
+<div id="listing"><div id="rows"></div>
+<p id="capacity"></p><button id="add" class="primary">Add batch</button></div>
+<form id="edit" hidden><h3 id="formTitle"></h3>
+<label>Location<input name="location" required maxlength="80"></label>
+<label>Start date<input type="date" name="start" required min="2000-01-01" max="2099-12-31"></label>
+<label>End date<input type="date" name="end" required max="2099-12-31"></label>
+<label>Spots left<input type="number" name="spots" min="0" max="9999" required inputmode="numeric"></label>
+<p>Enter 0 for a full trip. After the end date, visitors can enquire about future dates.</p>
+<button class="primary">Save batch</button> <button id="cancel" type="button">Cancel</button>
+</form>
+<details style="margin-top:22px"><summary>Change password</summary>
+<form id="change">
+<label>Current password<input required type="password" name="current" autocomplete="current-password"></label>
+<label>New password (12 characters minimum)<input required type="password" name="next" minlength="12" maxlength="128" autocomplete="new-password"></label>
+<label>Confirm new password<input required type="password" name="confirm" autocomplete="new-password"></label>
+<button class="primary">Update password</button>
+</form></details></section>
+
+</main><script type="module" src="/admin-bundle.js?v=4"></script></body></html>
